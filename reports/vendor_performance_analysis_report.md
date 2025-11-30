@@ -251,6 +251,7 @@ This suggests relationship investment pays dividends in operational efficiency.
 ### Q1. High-Margin Brands with Low Sell-Through
 
 **Business Question:** Which brands have attractive unit economics but are underperforming on volume? These represent promotional opportunities without margin sacrifice.
+
 ![Target brand table](figures/q1.png)
 ![Target brand scatter](figures/low_performing_brands.png)
 
