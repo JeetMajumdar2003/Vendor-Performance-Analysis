@@ -209,3 +209,7 @@ __marimo__/
 
 # Custom additions
 data/
+inventory.db
+inventory.db-shm
+inventory.db-wal
+reports/tables/vendor_sales_summary.csv
